@@ -1,4 +1,6 @@
 # How To Configure Cattle
+All of the following actions and commands assume the user is root. Sudo as necessary...
+
 1. Add EPEL repos to /etc/yum.repos.d
 2. `yum update`
 3. `yum install docker`
