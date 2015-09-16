@@ -12,8 +12,11 @@
 
 # Helpful Links
 http://www.rackspace.com/knowledge_center/article/set-up-mysql-master-slave-replication
+
 https://www.digitalocean.com/community/tutorials/how-to-set-up-master-slave-replication-in-mysql
+
 http://stackoverflow.com/questions/21143535/how-to-assign-local-variable-with-a-remote-command-result-in-bash-script
+
 https://coreos.com/etcd/docs/latest/getting-started-with-etcd.html#reading-and-writing-from-inside-a-container
 
 
