@@ -1,0 +1,2 @@
+* **Hairpin NAT** : http://forums.rancher.com/t/cant-access-load-balancer-from-its-own-ip/450/2
+* **Docker volumes in SELinux** : http://www.projectatomic.io/blog/2015/06/using-volumes-with-docker-can-cause-problems-with-selinux/
